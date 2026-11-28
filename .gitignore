@@ -1,0 +1,6 @@
+backend/data/raw/
+nvsi-project/backend/data/raw/
+data/raw/
+*.pyc
+__pycache__/
+.venv/
